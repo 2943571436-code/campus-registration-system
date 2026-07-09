@@ -1,0 +1,5 @@
+*.class
+*.db
+export_*.csv
+export_*.json
+__pycache__/
